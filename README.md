@@ -34,7 +34,6 @@
   <img src="https://img.shields.io/badge/PyTorch-0b1a3a?style=flat-square&logo=pytorch&logoColor=9fd3ff">
   <img src="https://img.shields.io/badge/TensorFlow-0b1a3a?style=flat-square&logo=tensorflow&logoColor=9fd3ff">
   <img src="https://img.shields.io/badge/OpenCV-0b1a3a?style=flat-square&logo=opencv&logoColor=9fd3ff">
-  <img src="https://img.shields.io/badge/Hugging_Face-0b1a3a?style=flat-square&logo=huggingface&logoColor=9fd3ff">
   <img src="https://img.shields.io/badge/Scikit--learn-0b1a3a?style=flat-square&logo=scikitlearn&logoColor=9fd3ff">
   <img src="https://img.shields.io/badge/Pandas-0b1a3a?style=flat-square&logo=pandas&logoColor=9fd3ff">
   <img src="https://img.shields.io/badge/Streamlit-0b1a3a?style=flat-square&logo=streamlit&logoColor=9fd3ff">
